@@ -1,0 +1,27 @@
+name: Keep Render API active
+
+on:
+  schedule:
+    # A request every 10 minutes keeps the Render free service from reaching
+    # its 15-minute idle timeout when GitHub Actions runs on schedule.
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Request the Render health endpoint
+        env:
+          RENDER_HEALTH_URL: ${{ vars.RENDER_HEALTH_URL }}
+        run: |
+          if [ -z "$RENDER_HEALTH_URL" ]; then
+            echo "Set the RENDER_HEALTH_URL repository variable to your Render /api/health URL."
+            exit 1
+          fi
+
+          curl --fail --silent --show-error --max-time 30 "$RENDER_HEALTH_URL"
