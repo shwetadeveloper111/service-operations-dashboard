@@ -1,0 +1,2171 @@
+[
+  {
+    "date": "2026-11-01",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 133277,
+    "errors": 221,
+    "p95_ms": 83,
+    "cost_usd": 23.99
+  },
+  {
+    "date": "2026-11-01",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 61756,
+    "errors": 246,
+    "p95_ms": 230,
+    "cost_usd": 56.82
+  },
+  {
+    "date": "2026-11-01",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 203005,
+    "errors": 967,
+    "p95_ms": 151,
+    "cost_usd": 89.32
+  },
+  {
+    "date": "2026-11-01",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 55222,
+    "errors": 86,
+    "p95_ms": 120,
+    "cost_usd": 34.24
+  },
+  {
+    "date": "2026-11-01",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 275514,
+    "errors": 796,
+    "p95_ms": 91,
+    "cost_usd": 30.31
+  },
+  {
+    "date": "2026-11-01",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 55539,
+    "errors": 448,
+    "p95_ms": 444,
+    "cost_usd": 42.21
+  },
+  {
+    "date": "2026-11-01",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 30144,
+    "errors": 186,
+    "p95_ms": 629,
+    "cost_usd": 15.98
+  },
+  {
+    "date": "2026-11-01",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 623788,
+    "errors": 653,
+    "p95_ms": 69,
+    "cost_usd": 49.9
+  },
+  {
+    "date": "2026-11-02",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 110181,
+    "errors": 191,
+    "p95_ms": 88,
+    "cost_usd": 19.83
+  },
+  {
+    "date": "2026-11-02",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 70972,
+    "errors": 302,
+    "p95_ms": 209,
+    "cost_usd": 65.29
+  },
+  {
+    "date": "2026-11-02",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 144151,
+    "errors": 665,
+    "p95_ms": 156,
+    "cost_usd": 63.43
+  },
+  {
+    "date": "2026-11-02",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 55797,
+    "errors": 85,
+    "p95_ms": 131,
+    "cost_usd": 34.59
+  },
+  {
+    "date": "2026-11-02",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 305768,
+    "errors": 1020,
+    "p95_ms": 68,
+    "cost_usd": 33.63
+  },
+  {
+    "date": "2026-11-02",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 38562,
+    "errors": 338,
+    "p95_ms": 424,
+    "cost_usd": 29.31
+  },
+  {
+    "date": "2026-11-02",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 23295,
+    "errors": 138,
+    "p95_ms": 624,
+    "cost_usd": 12.35
+  },
+  {
+    "date": "2026-11-02",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 552325,
+    "errors": 619,
+    "p95_ms": 43,
+    "cost_usd": 44.19
+  },
+  {
+    "date": "2026-11-03",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 143605,
+    "errors": 238,
+    "p95_ms": 92,
+    "cost_usd": 25.85
+  },
+  {
+    "date": "2026-11-03",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 81014,
+    "errors": 323,
+    "p95_ms": 229,
+    "cost_usd": 74.53
+  },
+  {
+    "date": "2026-11-03",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 163750,
+    "errors": 778,
+    "p95_ms": 147,
+    "cost_usd": 72.05
+  },
+  {
+    "date": "2026-11-03",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 42964,
+    "errors": 70,
+    "p95_ms": 141,
+    "cost_usd": 26.64
+  },
+  {
+    "date": "2026-11-03",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 343606,
+    "errors": 1150,
+    "p95_ms": 93,
+    "cost_usd": 37.8
+  },
+  {
+    "date": "2026-11-03",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 54645,
+    "errors": 437,
+    "p95_ms": 423,
+    "cost_usd": 41.53
+  },
+  {
+    "date": "2026-11-03",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 28687,
+    "errors": 188,
+    "p95_ms": 631,
+    "cost_usd": 15.2
+  },
+  {
+    "date": "2026-11-03",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 552861,
+    "errors": 616,
+    "p95_ms": 48,
+    "cost_usd": 44.23
+  },
+  {
+    "date": "2026-11-04",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 95655,
+    "errors": 181,
+    "p95_ms": 91,
+    "cost_usd": 17.22
+  },
+  {
+    "date": "2026-11-04",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 68254,
+    "errors": 289,
+    "p95_ms": 212,
+    "cost_usd": 62.79
+  },
+  {
+    "date": "2026-11-04",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 169812,
+    "errors": 814,
+    "p95_ms": 151,
+    "cost_usd": 74.72
+  },
+  {
+    "date": "2026-11-04",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 43260,
+    "errors": 65,
+    "p95_ms": 143,
+    "cost_usd": 26.82
+  },
+  {
+    "date": "2026-11-04",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 271739,
+    "errors": 814,
+    "p95_ms": 93,
+    "cost_usd": 29.89
+  },
+  {
+    "date": "2026-11-04",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 37407,
+    "errors": 325,
+    "p95_ms": 455,
+    "cost_usd": 28.43
+  },
+  {
+    "date": "2026-11-04",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 27892,
+    "errors": 179,
+    "p95_ms": 621,
+    "cost_usd": 14.78
+  },
+  {
+    "date": "2026-11-04",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 462507,
+    "errors": 504,
+    "p95_ms": 60,
+    "cost_usd": 37.0
+  },
+  {
+    "date": "2026-11-05",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 132948,
+    "errors": 234,
+    "p95_ms": null,
+    "cost_usd": 23.93
+  },
+  {
+    "date": "2026-11-05",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 70861,
+    "errors": 289,
+    "p95_ms": 223,
+    "cost_usd": 65.19
+  },
+  {
+    "date": "2026-11-05",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 186395,
+    "errors": 982,
+    "p95_ms": 160,
+    "cost_usd": 82.01
+  },
+  {
+    "date": "2026-11-05",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 43619,
+    "errors": 72,
+    "p95_ms": 138,
+    "cost_usd": 27.04
+  },
+  {
+    "date": "2026-11-05",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 343255,
+    "errors": 1114,
+    "p95_ms": 68,
+    "cost_usd": 37.76
+  },
+  {
+    "date": "2026-11-05",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 49002,
+    "errors": 394,
+    "p95_ms": 421,
+    "cost_usd": 37.24
+  },
+  {
+    "date": "2026-11-05",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 29286,
+    "errors": 173,
+    "p95_ms": 629,
+    "cost_usd": 15.52
+  },
+  {
+    "date": "2026-11-05",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 485380,
+    "errors": 563,
+    "p95_ms": 37,
+    "cost_usd": 38.83
+  },
+  {
+    "date": "2026-11-06",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 116332,
+    "errors": 204,
+    "p95_ms": 78,
+    "cost_usd": 20.94
+  },
+  {
+    "date": "2026-11-06",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 67563,
+    "errors": 270,
+    "p95_ms": 207,
+    "cost_usd": 62.16
+  },
+  {
+    "date": "2026-11-06",
+    "service": "Catalog",
+    "region": "us-west-2",
+    "requests": 180883,
+    "errors": 949,
+    "p95_ms": 154,
+    "cost_usd": 79.59
+  },
+  {
+    "date": "2026-11-06",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 52247,
+    "errors": 87,
+    "p95_ms": 156,
+    "cost_usd": 32.39
+  },
+  {
+    "date": "2026-11-06",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 350720,
+    "errors": 1121,
+    "p95_ms": 59,
+    "cost_usd": 38.58
+  },
+  {
+    "date": "2026-11-06",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 46408,
+    "errors": 407,
+    "p95_ms": 434,
+    "cost_usd": 35.27
+  },
+  {
+    "date": "2026-11-06",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 26408,
+    "errors": 152,
+    "p95_ms": 610,
+    "cost_usd": 14.0
+  },
+  {
+    "date": "2026-11-06",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 492090,
+    "errors": 581,
+    "p95_ms": 63,
+    "cost_usd": 39.37
+  },
+  {
+    "date": "2026-11-07",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 146670,
+    "errors": 269,
+    "p95_ms": 97,
+    "cost_usd": 26.4
+  },
+  {
+    "date": "2026-11-07",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 78789,
+    "errors": 305,
+    "p95_ms": 201,
+    "cost_usd": 72.49
+  },
+  {
+    "date": "2026-11-07",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 183284,
+    "errors": 881,
+    "p95_ms": 146,
+    "cost_usd": 80.64
+  },
+  {
+    "date": "2026-11-07",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 43378,
+    "errors": 73,
+    "p95_ms": 133,
+    "cost_usd": 26.89
+  },
+  {
+    "date": "2026-11-07",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 330289,
+    "errors": 1000,
+    "p95_ms": 94,
+    "cost_usd": 36.33
+  },
+  {
+    "date": "2026-11-07",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 39501,
+    "errors": 339,
+    "p95_ms": 421,
+    "cost_usd": 30.02
+  },
+  {
+    "date": "2026-11-07",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 31100,
+    "errors": 195,
+    "p95_ms": 630,
+    "cost_usd": 16.48
+  },
+  {
+    "date": "2026-11-07",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 523959,
+    "errors": 554,
+    "p95_ms": 67,
+    "cost_usd": 41.92
+  },
+  {
+    "date": "2026-11-08",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 120115,
+    "errors": 206,
+    "p95_ms": 80,
+    "cost_usd": 21.62
+  },
+  {
+    "date": "2026-11-08",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 73492,
+    "errors": 287,
+    "p95_ms": 200,
+    "cost_usd": 67.61
+  },
+  {
+    "date": "2026-11-08",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 201053,
+    "errors": 1053,
+    "p95_ms": 159,
+    "cost_usd": 88.46
+  },
+  {
+    "date": "2026-11-08",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 43717,
+    "errors": 64,
+    "p95_ms": 128,
+    "cost_usd": 27.1
+  },
+  {
+    "date": "2026-11-08",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 273139,
+    "errors": 816,
+    "p95_ms": 83,
+    "cost_usd": 30.05
+  },
+  {
+    "date": "2026-11-08",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 55642,
+    "errors": 496,
+    "p95_ms": 446,
+    "cost_usd": 42.29
+  },
+  {
+    "date": "2026-11-08",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 33716,
+    "errors": 214,
+    "p95_ms": 616,
+    "cost_usd": -7.25
+  },
+  {
+    "date": "2026-11-08",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 557409,
+    "errors": 652,
+    "p95_ms": 53,
+    "cost_usd": 44.59
+  },
+  {
+    "date": "2026-11-09",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 98018,
+    "errors": 184,
+    "p95_ms": 83,
+    "cost_usd": 17.64
+  },
+  {
+    "date": "2026-11-09",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 68011,
+    "errors": 302,
+    "p95_ms": 231,
+    "cost_usd": 62.57
+  },
+  {
+    "date": "2026-11-09",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 198510,
+    "errors": 969,
+    "p95_ms": 170,
+    "cost_usd": 87.34
+  },
+  {
+    "date": "2026-11-09",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 58598,
+    "errors": 94,
+    "p95_ms": 142,
+    "cost_usd": 36.33
+  },
+  {
+    "date": "2026-11-09",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 335636,
+    "errors": 1092,
+    "p95_ms": 56,
+    "cost_usd": 36.92
+  },
+  {
+    "date": "2026-11-09",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 39918,
+    "errors": 325,
+    "p95_ms": 458,
+    "cost_usd": 30.34
+  },
+  {
+    "date": "2026-11-09",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 34923,
+    "errors": 227,
+    "p95_ms": 626,
+    "cost_usd": 18.51
+  },
+  {
+    "date": "2026-11-09",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 566986,
+    "errors": 638,
+    "p95_ms": 41,
+    "cost_usd": 45.36
+  },
+  {
+    "date": "2026-11-10",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 101460,
+    "errors": 186,
+    "p95_ms": 83,
+    "cost_usd": 18.26
+  },
+  {
+    "date": "2026-11-10",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 59332,
+    "errors": 231,
+    "p95_ms": 220,
+    "cost_usd": 54.59
+  },
+  {
+    "date": "2026-11-10",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 214063,
+    "errors": 995,
+    "p95_ms": 178,
+    "cost_usd": 94.19
+  },
+  {
+    "date": "2026-11-10",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 51033,
+    "errors": 87,
+    "p95_ms": 126,
+    "cost_usd": 31.64
+  },
+  {
+    "date": "2026-11-10",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 237446,
+    "errors": 756,
+    "p95_ms": 77,
+    "cost_usd": 26.12
+  },
+  {
+    "date": "2026-11-10",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 40702,
+    "errors": 343,
+    "p95_ms": 438,
+    "cost_usd": 30.93
+  },
+  {
+    "date": "2026-11-10",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 34147,
+    "errors": 217,
+    "p95_ms": 623,
+    "cost_usd": 18.1
+  },
+  {
+    "date": "2026-11-10",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 492977,
+    "errors": 525,
+    "p95_ms": 72,
+    "cost_usd": 39.44
+  },
+  {
+    "date": "2026-11-11",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 113458,
+    "errors": 191,
+    "p95_ms": 96,
+    "cost_usd": 20.42
+  },
+  {
+    "date": "2026-11-11",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 73184,
+    "errors": 293,
+    "p95_ms": 218,
+    "cost_usd": 67.33
+  },
+  {
+    "date": "2026-11-11",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 166543,
+    "errors": 771,
+    "p95_ms": 151,
+    "cost_usd": 73.28
+  },
+  {
+    "date": "2026-11-11",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 60292,
+    "errors": 98,
+    "p95_ms": 129,
+    "cost_usd": 37.38
+  },
+  {
+    "date": "2026-11-11",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 238682,
+    "errors": 728,
+    "p95_ms": 90,
+    "cost_usd": 26.26
+  },
+  {
+    "date": "2026-11-11",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 45826,
+    "errors": 366,
+    "p95_ms": 429,
+    "cost_usd": 34.83
+  },
+  {
+    "date": "2026-11-11",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 24875,
+    "errors": 144,
+    "p95_ms": 626,
+    "cost_usd": 13.18
+  },
+  {
+    "date": "2026-11-11",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 547470,
+    "errors": 646,
+    "p95_ms": 38,
+    "cost_usd": 43.8
+  },
+  {
+    "date": "2026-11-12",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 103367,
+    "errors": 175,
+    "p95_ms": 108,
+    "cost_usd": 18.61
+  },
+  {
+    "date": "2026-11-12",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 73870,
+    "errors": 308,
+    "p95_ms": 218,
+    "cost_usd": 67.96
+  },
+  {
+    "date": "2026-11-12",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 213445,
+    "errors": 1075,
+    "p95_ms": 158,
+    "cost_usd": 93.92
+  },
+  {
+    "date": "2026-11-12",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 58652,
+    "errors": 93,
+    "p95_ms": 147,
+    "cost_usd": 36.36
+  },
+  {
+    "date": "2026-11-12",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 315476,
+    "errors": 983,
+    "p95_ms": 65,
+    "cost_usd": 34.7
+  },
+  {
+    "date": "2026-11-12",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 44233,
+    "errors": 396,
+    "p95_ms": 429,
+    "cost_usd": 33.62
+  },
+  {
+    "date": "2026-11-12",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 31824,
+    "errors": 195,
+    "p95_ms": 603,
+    "cost_usd": 16.87
+  },
+  {
+    "date": "2026-11-12",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 433742,
+    "errors": 469,
+    "p95_ms": 38,
+    "cost_usd": 34.7
+  },
+  {
+    "date": "2026-11-13",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 124688,
+    "errors": 217,
+    "p95_ms": 101,
+    "cost_usd": 22.44
+  },
+  {
+    "date": "2026-11-13",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 61994,
+    "errors": 261,
+    "p95_ms": 220,
+    "cost_usd": 57.03
+  },
+  {
+    "date": "2026-11-13",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 205765,
+    "errors": 1018,
+    "p95_ms": 168,
+    "cost_usd": 90.54
+  },
+  {
+    "date": "2026-11-13",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 50632,
+    "errors": 83,
+    "p95_ms": 153,
+    "cost_usd": 31.39
+  },
+  {
+    "date": "2026-11-13",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 307119,
+    "errors": 926,
+    "p95_ms": 56,
+    "cost_usd": 33.78
+  },
+  {
+    "date": "2026-11-13",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 53069,
+    "errors": 439,
+    "p95_ms": 457,
+    "cost_usd": 40.33
+  },
+  {
+    "date": "2026-11-13",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 34914,
+    "errors": 206,
+    "p95_ms": 605,
+    "cost_usd": 18.5
+  },
+  {
+    "date": "2026-11-13",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 504448,
+    "errors": 590,
+    "p95_ms": 63,
+    "cost_usd": 40.36
+  },
+  {
+    "date": "2026-11-14",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 117753,
+    "errors": 198,
+    "p95_ms": 94,
+    "cost_usd": 21.2
+  },
+  {
+    "date": "2026-11-14",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 85132,
+    "errors": 380,
+    "p95_ms": 206,
+    "cost_usd": 78.32
+  },
+  {
+    "date": "2026-11-14",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 164313,
+    "errors": 771,
+    "p95_ms": 179,
+    "cost_usd": 72.3
+  },
+  {
+    "date": "2026-11-14",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 51459,
+    "errors": 89,
+    "p95_ms": 144,
+    "cost_usd": 31.9
+  },
+  {
+    "date": "2026-11-14",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 274624,
+    "errors": 869,
+    "p95_ms": 62,
+    "cost_usd": 30.21
+  },
+  {
+    "date": "2026-11-14",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 45878,
+    "errors": 412,
+    "p95_ms": 426,
+    "cost_usd": 34.87
+  },
+  {
+    "date": "2026-11-14",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 24063,
+    "errors": 152,
+    "p95_ms": 601,
+    "cost_usd": 12.75
+  },
+  {
+    "date": "2026-11-14",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 476020,
+    "errors": 536,
+    "p95_ms": 60,
+    "cost_usd": 38.08
+  },
+  {
+    "date": "2026-11-15",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 145528,
+    "errors": 260,
+    "p95_ms": 116,
+    "cost_usd": 26.2
+  },
+  {
+    "date": "2026-11-15",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 70107,
+    "errors": 276,
+    "p95_ms": 217,
+    "cost_usd": 64.5
+  },
+  {
+    "date": "2026-11-15",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 164094,
+    "errors": 881,
+    "p95_ms": 147,
+    "cost_usd": 72.2
+  },
+  {
+    "date": "2026-11-15",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 44910,
+    "errors": 69,
+    "p95_ms": 129,
+    "cost_usd": 27.84
+  },
+  {
+    "date": "2026-11-15",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 266664,
+    "errors": 827,
+    "p95_ms": 81,
+    "cost_usd": 29.33
+  },
+  {
+    "date": "2026-11-15",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 46095,
+    "errors": 419,
+    "p95_ms": 457,
+    "cost_usd": 35.03
+  },
+  {
+    "date": "2026-11-15",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 34413,
+    "errors": 224,
+    "p95_ms": 601,
+    "cost_usd": 18.24
+  },
+  {
+    "date": "2026-11-15",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 491799,
+    "errors": 507,
+    "p95_ms": 68,
+    "cost_usd": 39.34
+  },
+  {
+    "date": "2026-11-16",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 123447,
+    "errors": 206,
+    "p95_ms": 84,
+    "cost_usd": 22.22
+  },
+  {
+    "date": "2026-11-16",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 80698,
+    "errors": 328,
+    "p95_ms": 206,
+    "cost_usd": 74.24
+  },
+  {
+    "date": "2026-11-16",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 205819,
+    "errors": 1039,
+    "p95_ms": 154,
+    "cost_usd": 90.56
+  },
+  {
+    "date": "2026-11-16",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 58068,
+    "errors": 93,
+    "p95_ms": 149,
+    "cost_usd": 36.0
+  },
+  {
+    "date": "2026-11-16",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 297111,
+    "errors": 970,
+    "p95_ms": 62,
+    "cost_usd": 32.68
+  },
+  {
+    "date": "2026-11-16",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 49436,
+    "errors": 397,
+    "p95_ms": 438,
+    "cost_usd": 37.57
+  },
+  {
+    "date": "2026-11-16",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 29539,
+    "errors": 174,
+    "p95_ms": 621,
+    "cost_usd": 15.66
+  },
+  {
+    "date": "2026-11-16",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 604550,
+    "errors": 658,
+    "p95_ms": 61,
+    "cost_usd": 48.36
+  },
+  {
+    "date": "2026-11-17",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 123325,
+    "errors": 237,
+    "p95_ms": 111,
+    "cost_usd": 22.2
+  },
+  {
+    "date": "2026-11-17",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 55575,
+    "errors": 242,
+    "p95_ms": 237,
+    "cost_usd": 51.13
+  },
+  {
+    "date": "2026-11-17",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 174605,
+    "errors": 888,
+    "p95_ms": 180,
+    "cost_usd": 76.83
+  },
+  {
+    "date": "2026-11-17",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 42131,
+    "errors": 71,
+    "p95_ms": 142,
+    "cost_usd": 26.12
+  },
+  {
+    "date": "2026-11-17",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 309280,
+    "errors": 1031,
+    "p95_ms": 63,
+    "cost_usd": 34.02
+  },
+  {
+    "date": "2026-11-17",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 38255,
+    "errors": 302,
+    "p95_ms": 457,
+    "cost_usd": 29.07
+  },
+  {
+    "date": "2026-11-17",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 32273,
+    "errors": 185,
+    "p95_ms": 618,
+    "cost_usd": 17.1
+  },
+  {
+    "date": "2026-11-17",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 478111,
+    "errors": 539,
+    "p95_ms": 42,
+    "cost_usd": 38.25
+  },
+  {
+    "date": "2026-11-18",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 110660,
+    "errors": 209,
+    "p95_ms": 96,
+    "cost_usd": 19.92
+  },
+  {
+    "date": "2026-11-18",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 73049,
+    "errors": 309,
+    "p95_ms": 208,
+    "cost_usd": 67.21
+  },
+  {
+    "date": "2026-11-18",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 144104,
+    "errors": 664,
+    "p95_ms": 162,
+    "cost_usd": 63.41
+  },
+  {
+    "date": "2026-11-18",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 45797,
+    "errors": 68,
+    "p95_ms": 122,
+    "cost_usd": 28.39
+  },
+  {
+    "date": "2026-11-18",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 316667,
+    "errors": 1054,
+    "p95_ms": 89,
+    "cost_usd": 34.83
+  },
+  {
+    "date": "2026-11-18",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 38247,
+    "errors": 301,
+    "p95_ms": 454,
+    "cost_usd": 29.07
+  },
+  {
+    "date": "2026-11-18",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 28032,
+    "errors": 183,
+    "p95_ms": 622,
+    "cost_usd": 14.86
+  },
+  {
+    "date": "2026-11-18",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 479432,
+    "errors": 548,
+    "p95_ms": 71,
+    "cost_usd": 38.35
+  },
+  {
+    "date": "2026-11-19",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 102076,
+    "errors": 196,
+    "p95_ms": 104,
+    "cost_usd": 18.37
+  },
+  {
+    "date": "2026-11-19",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 70503,
+    "errors": 315,
+    "p95_ms": 225,
+    "cost_usd": 64.86
+  },
+  {
+    "date": "2026-11-19",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 192891,
+    "errors": 930,
+    "p95_ms": null,
+    "cost_usd": 84.87
+  },
+  {
+    "date": "2026-11-19",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 61861,
+    "errors": 93,
+    "p95_ms": 152,
+    "cost_usd": 38.35
+  },
+  {
+    "date": "2026-11-19",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 319871,
+    "errors": 1022,
+    "p95_ms": 73,
+    "cost_usd": 35.19
+  },
+  {
+    "date": "2026-11-19",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 46932,
+    "errors": 404,
+    "p95_ms": 425,
+    "cost_usd": 35.67
+  },
+  {
+    "date": "2026-11-19",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 30337,
+    "errors": 201,
+    "p95_ms": 604,
+    "cost_usd": 16.08
+  },
+  {
+    "date": "2026-11-19",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 605534,
+    "errors": 651,
+    "p95_ms": 39,
+    "cost_usd": 48.44
+  },
+  {
+    "date": "2026-11-20",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 105751,
+    "errors": 201,
+    "p95_ms": 94,
+    "cost_usd": 19.04
+  },
+  {
+    "date": "2026-11-20",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 78661,
+    "errors": 323,
+    "p95_ms": 236,
+    "cost_usd": 72.37
+  },
+  {
+    "date": "2026-11-20",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 180026,
+    "errors": 955,
+    "p95_ms": 162,
+    "cost_usd": 79.21
+  },
+  {
+    "date": "2026-11-20",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 58809,
+    "errors": 90,
+    "p95_ms": 127,
+    "cost_usd": 36.46
+  },
+  {
+    "date": "2026-11-20",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 299647,
+    "errors": 893,
+    "p95_ms": 54,
+    "cost_usd": 32.96
+  },
+  {
+    "date": "2026-11-20",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 52448,
+    "errors": 411,
+    "p95_ms": 439,
+    "cost_usd": 39.86
+  },
+  {
+    "date": "2026-11-20",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 30767,
+    "errors": 185,
+    "p95_ms": 601,
+    "cost_usd": 16.31
+  },
+  {
+    "date": "2026-11-20",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 481813,
+    "errors": 517,
+    "p95_ms": 51,
+    "cost_usd": 38.55
+  },
+  {
+    "date": "2026-11-21",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 127408,
+    "errors": 233,
+    "p95_ms": 106,
+    "cost_usd": 22.93
+  },
+  {
+    "date": "2026-11-21",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 83906,
+    "errors": 327,
+    "p95_ms": 218,
+    "cost_usd": 77.19
+  },
+  {
+    "date": "2026-11-21",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 168077,
+    "errors": 895,
+    "p95_ms": 157,
+    "cost_usd": 73.95
+  },
+  {
+    "date": "2026-11-21",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 44656,
+    "errors": 75,
+    "p95_ms": 145,
+    "cost_usd": 27.69
+  },
+  {
+    "date": "2026-11-21",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 287662,
+    "errors": 848,
+    "p95_ms": 65,
+    "cost_usd": 31.64
+  },
+  {
+    "date": "2026-11-21",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 42991,
+    "errors": 348,
+    "p95_ms": 440,
+    "cost_usd": 32.67
+  },
+  {
+    "date": "2026-11-21",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 33195,
+    "errors": 197,
+    "p95_ms": 628,
+    "cost_usd": 17.59
+  },
+  {
+    "date": "2026-11-21",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 632087,
+    "errors": 732,
+    "p95_ms": 33,
+    "cost_usd": 50.57
+  },
+  {
+    "date": "2026-11-22",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 103050,
+    "errors": 175,
+    "p95_ms": 100,
+    "cost_usd": 18.55
+  },
+  {
+    "date": "2026-11-22",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 72295,
+    "errors": 309,
+    "p95_ms": 212,
+    "cost_usd": 66.51
+  },
+  {
+    "date": "2026-11-22",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 167688,
+    "errors": 838,
+    "p95_ms": 178,
+    "cost_usd": 73.78
+  },
+  {
+    "date": "2026-11-22",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 56219,
+    "errors": 87,
+    "p95_ms": 151,
+    "cost_usd": 34.86
+  },
+  {
+    "date": "2026-11-22",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 320656,
+    "errors": 1049,
+    "p95_ms": 74,
+    "cost_usd": 35.27
+  },
+  {
+    "date": "2026-11-22",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 39310,
+    "errors": 318,
+    "p95_ms": 456,
+    "cost_usd": 29.88
+  },
+  {
+    "date": "2026-11-22",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 30770,
+    "errors": 177,
+    "p95_ms": 611,
+    "cost_usd": 16.31
+  },
+  {
+    "date": "2026-11-22",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 461655,
+    "errors": 530,
+    "p95_ms": 63,
+    "cost_usd": 36.93
+  },
+  {
+    "date": "2026-11-23",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 124898,
+    "errors": 211,
+    "p95_ms": 78,
+    "cost_usd": 22.48
+  },
+  {
+    "date": "2026-11-23",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 66723,
+    "errors": 296,
+    "p95_ms": 212,
+    "cost_usd": 61.39
+  },
+  {
+    "date": "2026-11-23",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 144617,
+    "errors": 755,
+    "p95_ms": 166,
+    "cost_usd": 63.63
+  },
+  {
+    "date": "2026-11-23",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 43219,
+    "errors": 68,
+    "p95_ms": 126,
+    "cost_usd": 26.8
+  },
+  {
+    "date": "2026-11-23",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 232775,
+    "errors": 669,
+    "p95_ms": 72,
+    "cost_usd": 25.61
+  },
+  {
+    "date": "2026-11-23",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 43769,
+    "errors": 386,
+    "p95_ms": 449,
+    "cost_usd": 33.26
+  },
+  {
+    "date": "2026-11-23",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 25947,
+    "errors": 150,
+    "p95_ms": 598,
+    "cost_usd": 13.75
+  },
+  {
+    "date": "2026-11-23",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 582679,
+    "errors": 637,
+    "p95_ms": 60,
+    "cost_usd": 46.61
+  },
+  {
+    "date": "2026-11-24",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 147289,
+    "errors": 258,
+    "p95_ms": 102,
+    "cost_usd": 26.51
+  },
+  {
+    "date": "2026-11-24",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 76763,
+    "errors": 299,
+    "p95_ms": 219,
+    "cost_usd": 70.62
+  },
+  {
+    "date": "2026-11-24",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 158896,
+    "errors": 4188,
+    "p95_ms": 163,
+    "cost_usd": 69.91
+  },
+  {
+    "date": "2026-11-24",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 44826,
+    "errors": 67,
+    "p95_ms": 140,
+    "cost_usd": 27.79
+  },
+  {
+    "date": "2026-11-24",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 263043,
+    "errors": 828,
+    "p95_ms": 59,
+    "cost_usd": 28.93
+  },
+  {
+    "date": "2026-11-24",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 46026,
+    "errors": 394,
+    "p95_ms": 423,
+    "cost_usd": 34.98
+  },
+  {
+    "date": "2026-11-24",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 33264,
+    "errors": 194,
+    "p95_ms": 599,
+    "cost_usd": 17.63
+  },
+  {
+    "date": "2026-11-24",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 428019,
+    "errors": 484,
+    "p95_ms": 43,
+    "cost_usd": 34.24
+  },
+  {
+    "date": "2026-11-25",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 111626,
+    "errors": 196,
+    "p95_ms": 79,
+    "cost_usd": 20.09
+  },
+  {
+    "date": "2026-11-25",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 57297,
+    "errors": 247,
+    "p95_ms": 208,
+    "cost_usd": 52.71
+  },
+  {
+    "date": "2026-11-25",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 192781,
+    "errors": 5269,
+    "p95_ms": 161,
+    "cost_usd": 84.82
+  },
+  {
+    "date": "2026-11-25",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 50278,
+    "errors": 79,
+    "p95_ms": 134,
+    "cost_usd": 31.17
+  },
+  {
+    "date": "2026-11-25",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 309527,
+    "errors": 905,
+    "p95_ms": 94,
+    "cost_usd": 34.05
+  },
+  {
+    "date": "2026-11-25",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 42447,
+    "errors": 333,
+    "p95_ms": 458,
+    "cost_usd": 32.26
+  },
+  {
+    "date": "2026-11-25",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 24318,
+    "errors": 154,
+    "p95_ms": 612,
+    "cost_usd": 12.89
+  },
+  {
+    "date": "2026-11-25",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 570696,
+    "errors": 642,
+    "p95_ms": 42,
+    "cost_usd": 45.66
+  },
+  {
+    "date": "2026-11-26",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 140046,
+    "errors": 251,
+    "p95_ms": 78,
+    "cost_usd": 25.21
+  },
+  {
+    "date": "2026-11-26",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 79059,
+    "errors": 349,
+    "p95_ms": 210,
+    "cost_usd": 72.73
+  },
+  {
+    "date": "2026-11-26",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 175235,
+    "errors": 4336,
+    "p95_ms": 162,
+    "cost_usd": 77.1
+  },
+  {
+    "date": "2026-11-26",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 56448,
+    "errors": 84,
+    "p95_ms": 145,
+    "cost_usd": 35.0
+  },
+  {
+    "date": "2026-11-26",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 307094,
+    "errors": 895,
+    "p95_ms": 94,
+    "cost_usd": 33.78
+  },
+  {
+    "date": "2026-11-26",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 41905,
+    "errors": 347,
+    "p95_ms": 453,
+    "cost_usd": 31.85
+  },
+  {
+    "date": "2026-11-26",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 31379,
+    "errors": 190,
+    "p95_ms": 630,
+    "cost_usd": 16.63
+  },
+  {
+    "date": "2026-11-26",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 526842,
+    "errors": 595,
+    "p95_ms": 44,
+    "cost_usd": 42.15
+  },
+  {
+    "date": "2026-11-27",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 108869,
+    "errors": 187,
+    "p95_ms": 102,
+    "cost_usd": 19.6
+  },
+  {
+    "date": "2026-11-27",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 77041,
+    "errors": 335,
+    "p95_ms": 220,
+    "cost_usd": 70.88
+  },
+  {
+    "date": "2026-11-27",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 205634,
+    "errors": 5150,
+    "p95_ms": 157,
+    "cost_usd": 90.48
+  },
+  {
+    "date": "2026-11-27",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 54905,
+    "errors": 87,
+    "p95_ms": 132,
+    "cost_usd": 34.04
+  },
+  {
+    "date": "2026-11-27",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 301661,
+    "errors": 943,
+    "p95_ms": 94,
+    "cost_usd": 33.18
+  },
+  {
+    "date": "2026-11-27",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 44504,
+    "errors": 359,
+    "p95_ms": 424,
+    "cost_usd": 33.82
+  },
+  {
+    "date": "2026-11-27",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 31842,
+    "errors": 185,
+    "p95_ms": 616,
+    "cost_usd": 16.88
+  },
+  {
+    "date": "2026-11-27",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 586010,
+    "errors": 680,
+    "p95_ms": 52,
+    "cost_usd": 46.88
+  },
+  {
+    "date": "2026-11-28",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 127113,
+    "errors": 233,
+    "p95_ms": 79,
+    "cost_usd": 22.88
+  },
+  {
+    "date": "2026-11-28",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 63110,
+    "errors": 269,
+    "p95_ms": 228,
+    "cost_usd": 58.06
+  },
+  {
+    "date": "2026-11-28",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 151061,
+    "errors": 3724,
+    "p95_ms": 161,
+    "cost_usd": 66.47
+  },
+  {
+    "date": "2026-11-28",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 53195,
+    "errors": 79,
+    "p95_ms": 157,
+    "cost_usd": 32.98
+  },
+  {
+    "date": "2026-11-28",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 351468,
+    "errors": 1144,
+    "p95_ms": 64,
+    "cost_usd": 38.66
+  },
+  {
+    "date": "2026-11-28",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 46245,
+    "errors": 374,
+    "p95_ms": 428,
+    "cost_usd": 35.15
+  },
+  {
+    "date": "2026-11-28",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 29006,
+    "errors": 172,
+    "p95_ms": 630,
+    "cost_usd": 15.37
+  },
+  {
+    "date": "2026-11-28",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 581694,
+    "errors": 614,
+    "p95_ms": 36,
+    "cost_usd": 46.54
+  },
+  {
+    "date": "2026-11-29",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 138752,
+    "errors": 242,
+    "p95_ms": 80,
+    "cost_usd": 24.98
+  },
+  {
+    "date": "2026-11-29",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 86258,
+    "errors": 379,
+    "p95_ms": 223,
+    "cost_usd": 79.36
+  },
+  {
+    "date": "2026-11-29",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 175778,
+    "errors": 4262,
+    "p95_ms": 161,
+    "cost_usd": 77.34
+  },
+  {
+    "date": "2026-11-29",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 58936,
+    "errors": 98,
+    "p95_ms": 155,
+    "cost_usd": 36.54
+  },
+  {
+    "date": "2026-11-29",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 303354,
+    "errors": 979,
+    "p95_ms": 60,
+    "cost_usd": 33.37
+  },
+  {
+    "date": "2026-11-29",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 55960,
+    "errors": 487,
+    "p95_ms": 431,
+    "cost_usd": 42.53
+  },
+  {
+    "date": "2026-11-29",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 33729,
+    "errors": 213,
+    "p95_ms": 611,
+    "cost_usd": 17.88
+  },
+  {
+    "date": "2026-11-29",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 408162,
+    "errors": 426,
+    "p95_ms": 50,
+    "cost_usd": 32.65
+  },
+  {
+    "date": "2026-11-30",
+    "service": "identity",
+    "region": "ap-south-1",
+    "requests": 117130,
+    "errors": 200,
+    "p95_ms": 104,
+    "cost_usd": 21.08
+  },
+  {
+    "date": "2026-11-30",
+    "service": "checkout",
+    "region": "eu-west-2",
+    "requests": 70143,
+    "errors": 312,
+    "p95_ms": 223,
+    "cost_usd": 64.53
+  },
+  {
+    "date": "2026-11-30",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 198318,
+    "errors": 5054,
+    "p95_ms": 176,
+    "cost_usd": 87.26
+  },
+  {
+    "date": "2026-11-30",
+    "service": "ledger",
+    "region": "us-east-2",
+    "requests": 49444,
+    "errors": 84,
+    "p95_ms": 155,
+    "cost_usd": 30.66
+  },
+  {
+    "date": "2026-11-30",
+    "service": "notifications",
+    "region": "eu-west-2",
+    "requests": 243566,
+    "errors": 800,
+    "p95_ms": 94,
+    "cost_usd": 26.79
+  },
+  {
+    "date": "2026-11-30",
+    "service": "media-transform",
+    "region": "us-west-2",
+    "requests": 53095,
+    "errors": 485,
+    "p95_ms": 424,
+    "cost_usd": 40.35
+  },
+  {
+    "date": "2026-11-30",
+    "service": "analytics",
+    "region": "ap-south-1",
+    "requests": 27389,
+    "errors": 183,
+    "p95_ms": 633,
+    "cost_usd": 14.52
+  },
+  {
+    "date": "2026-11-30",
+    "service": "edge-router",
+    "region": "us-east-2",
+    "requests": 442120,
+    "errors": 518,
+    "p95_ms": 58,
+    "cost_usd": 35.37
+  },
+  {
+    "date": "2026-11-06",
+    "service": "catalog",
+    "region": "us-west-2",
+    "requests": 180883,
+    "errors": 949,
+    "p95_ms": 154,
+    "cost_usd": 79.59
+  }
+]

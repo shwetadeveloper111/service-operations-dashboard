@@ -1,0 +1,26 @@
+# Frontend dependencies and generated output
+node_modules/
+frontend/dist/
+.vite/
+npm-debug.log*
+
+# Python virtual environments, bytecode, and test/build caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and environment-specific settings
+.env
+.env.*
+!.env.example
+
+# Local editor and operating system files
+.DS_Store
+.idea/
+.vscode/
